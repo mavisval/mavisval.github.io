@@ -43,7 +43,7 @@ nav_order: 2
   <section class="teaching-group">
     <p class="teaching-label">Supervision</p>
     <article>
-      <h2>Four Bachelor End Projects</h2>
+      <h2>Five Bachelor End Projects</h2>
       <p>Eindhoven University of Technology</p>
       <time>2024/25–2026/27</time>
     </article>
