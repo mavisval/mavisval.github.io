@@ -24,6 +24,6 @@ I expect to complete my PhD in 2027.
 
 My research focuses on sustainable operations and supply chain management. I study how circular business models, such as remanufacturing, refurbishment, and leasing, can create economic value while improving environmental and societal outcomes, in both commercial and humanitarian settings. My work develops stylized optimization models, often incorporating game-theoretic interactions and consumer choice.
 
-My broader research interests include pricing and strategic customer behavior in queueing systems.
+My broader research interests include pricing and strategic customer behavior in service systems, such as queues.
 
 </div>
