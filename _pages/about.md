@@ -19,11 +19,11 @@ social: true # includes social icons at the bottom of the page
 
 <div class="about-introduction" markdown="1">
 
-I’m Zhongxin Hu (pronounced “Jong-sheen Hoo”), a PhD candidate in Operations Management at Eindhoven University of Technology and currently a visiting PhD student at INSEAD.<br>
+I’m Zhongxin Hu (pronounced “Jong-sheen Hoo”), a PhD candidate in Operations Management at Eindhoven University of Technology and currently a visiting researcher at INSEAD.<br>
 I expect to complete my PhD in 2027.
 
-My research focuses on sustainable operations and supply chain management. I’m particularly interested in circular business models, such as remanufacturing and refurbishment, and in how firms can design operational strategies that create economic value while also improving environmental and societal outcomes. My work primarily uses analytical modeling and optimization.
+My research focuses on sustainable operations and supply chain management. I study how circular business models, such as remanufacturing, refurbishment, and leasing, can create economic value while improving environmental and societal outcomes, in both commercial and humanitarian settings. My work develops stylized optimization models, often incorporating game-theoretic interactions and consumer choice.
 
-My broader research interests include pricing and equilibrium analysis in queueing systems and sequential games.
+My broader research interests include pricing and strategic customer behavior in queueing systems.
 
 </div>
