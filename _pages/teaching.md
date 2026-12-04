@@ -47,5 +47,10 @@ nav_order: 2
       <p>Eindhoven University of Technology</p>
       <time>2024/25–2026/27</time>
     </article>
+    <article>
+      <h2>Research Mentor, one-on-one graduate research project</h2>
+      <p>Lumiere Education</p>
+      <time>2026</time>
+    </article>
   </section>
 </div>
