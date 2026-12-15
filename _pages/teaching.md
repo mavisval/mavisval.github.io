@@ -41,12 +41,36 @@ nav_order: 2
   </section>
 
   <section class="teaching-group">
-    <p class="teaching-label">Supervision</p>
+    <p class="teaching-label">Supervision · Bachelor End Projects, TU/e</p>
     <article>
-      <h2>Five Bachelor End Projects</h2>
-      <p>Eindhoven University of Technology</p>
-      <time>2024/25–2026/27</time>
+      <h2>AI-supported operational purchasing at Hytech-Pommec</h2>
+      <p>First and daily supervisor</p>
+      <time>2026/27 (ongoing)</time>
     </article>
+    <article>
+      <h2>Title TBD</h2>
+      <p>First and daily supervisor</p>
+      <time>2026/27 (ongoing)</time>
+    </article>
+    <article>
+      <h2>Condition-based maintenance policy for bearings: minimizing total expected cost rate</h2>
+      <p>First and daily supervisor</p>
+      <time>2025/26</time>
+    </article>
+    <article>
+      <h2>Evaluating task scheduling methods for manual labor in front-end semiconductor fabs: a simulation study</h2>
+      <p>Daily supervisor (first supervisor: Dr. Christina Imdahl) · Industry partner: NXP Semiconductors</p>
+      <time>2024/25</time>
+    </article>
+    <article>
+      <h2>Optimizing the pay-per-use price and timing of remanufacturing for leasing medical devices to hospitals in low-resource countries</h2>
+      <p>Daily supervisor (first supervisor: Dr. Christina Imdahl)</p>
+      <time>2024/25</time>
+    </article>
+  </section>
+
+  <section class="teaching-group">
+    <p class="teaching-label">Supervision · Other</p>
     <article>
       <h2>Research Mentor, one-on-one graduate research project</h2>
       <p>Lumiere Education</p>
