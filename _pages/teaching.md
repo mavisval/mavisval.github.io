@@ -59,7 +59,7 @@ nav_order: 2
     </article>
     <article>
       <h2>Evaluating task scheduling methods for manual labor in front-end semiconductor fabs: a simulation study</h2>
-      <p>Daily supervisor (first supervisor: Dr. Christina Imdahl) · Industry partner: NXP Semiconductors</p>
+      <p>Daily supervisor (first supervisor: Dr. Christina Imdahl)</p>
       <time>2024/25</time>
     </article>
     <article>
