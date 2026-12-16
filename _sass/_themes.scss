@@ -341,17 +341,6 @@ a:focus-visible {
   padding-left: clamp(1.1rem, 4vw, 2rem);
 }
 
-/*
- * Subpages use a wider 1080px column; the homepage (it has the profile photo)
- * keeps site.max_width. The menu bar and footer follow the page content so
- * their edges line up.
- */
-body:not(:has(.profile)) #navbar > .container,
-body:not(:has(.profile)) .container[role="main"],
-body:not(:has(.profile)) footer > .container {
-  max-width: 1080px;
-}
-
 .navbar {
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
