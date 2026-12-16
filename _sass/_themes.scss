@@ -630,19 +630,6 @@ html[data-theme="dark"] .publications h2.bibliography {
   border-bottom: 0;
 }
 
-/* Papers page (_pages/publications.html, data in _data/papers.yml). */
-:root {
-  --paper-status-published: #4f7e66;
-  --paper-status-working: #9a7440;
-  --paper-status-progress: #5f7487;
-}
-
-html[data-theme="dark"] {
-  --paper-status-published: #a5cfb7;
-  --paper-status-working: #d8b88a;
-  --paper-status-progress: #a9bccd;
-}
-
 .research-intro {
   margin-bottom: 2.5rem;
 }
@@ -673,18 +660,11 @@ html[data-theme="dark"] {
 }
 
 .paper {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  column-gap: 2rem;
   padding: 1.1rem 0;
 }
 
 .paper + .paper {
   border-top: 1px solid color-mix(in srgb, var(--global-divider-color) 70%, transparent);
-}
-
-.paper > * {
-  grid-column: 1;
 }
 
 .paper .paper-title {
@@ -706,38 +686,6 @@ html[data-theme="dark"] {
   text-decoration: none;
 }
 
-.paper .paper-venue {
-  grid-row: 1;
-  grid-column: 2;
-  margin: 0.2rem 0 0;
-  color: var(--global-text-color-light);
-  font-size: 0.86rem;
-  line-height: 1.45;
-  text-align: right;
-  white-space: nowrap;
-}
-
-.paper-status {
-  display: block;
-  margin-bottom: 0.15rem;
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.paper-status--published {
-  color: var(--paper-status-published);
-}
-
-.paper-status--working {
-  color: var(--paper-status-working);
-}
-
-.paper-status--progress {
-  color: var(--paper-status-progress);
-}
-
 .paper .paper-authors {
   margin: 0;
   color: var(--global-text-color-light);
@@ -756,7 +704,6 @@ html[data-theme="dark"] {
 }
 
 .paper .paper-summary {
-  grid-column: 1 / -1;
   max-width: none;
   margin: 0.45rem 0 0;
   font-size: 0.95rem;
@@ -1076,6 +1023,29 @@ html[data-theme="dark"] .teaching-label {
   transform: none;
 }
 
+/* Social icons under the profile photo (_layouts/about.liquid). */
+.profile .profile-social {
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+}
+
+.profile .profile-social .contact-icons {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.profile .profile-social .contact-icons a {
+  margin: 0 0.4rem;
+  font-size: 1.2rem;
+}
+
+.profile .profile-social .contact-note {
+  margin-top: 0.35rem;
+  color: var(--global-text-color-light);
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
 .card {
   border: 1px solid var(--global-divider-color);
   border-radius: 0.25rem;
@@ -1086,6 +1056,16 @@ footer {
   border-top: 1px solid var(--global-divider-color);
   background: transparent;
   font-size: 0.84rem;
+}
+
+/* Footer layout from _includes/footer.liquid: copyright left, last updated right. */
+footer .site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  color: var(--global-text-color-light);
+  text-align: left;
 }
 
 @media (max-width: 767.98px) {
@@ -1156,20 +1136,6 @@ footer {
 
   .project-period > h2 {
     margin-bottom: 1rem;
-  }
-
-  .paper {
-    display: block;
-  }
-
-  .paper .paper-venue {
-    margin: 0 0 0.3rem;
-    text-align: left;
-  }
-
-  .paper-status {
-    display: inline;
-    margin-right: 0.5rem;
   }
 
   .teaching-group {

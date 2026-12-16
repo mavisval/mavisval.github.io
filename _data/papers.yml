@@ -2,8 +2,7 @@
 #
 # Each group becomes one section. Per paper:
 #   title, url (optional, title link), authors (your own name is bolded automatically),
-#   summary (one line on what the paper does), status (label on the right),
-#   status_type (working | progress | published; picks the label colour), venue, year,
+#   summary (one line on what the paper does), venue, year (shown under the authors),
 #   presentations (optional; collapsed by default; an award on one is also shown when collapsed), links.
 
 - group: Working papers
@@ -12,8 +11,6 @@
       url: https://www.researchgate.net/publication/406075772_Profit_Meets_Purpose_Refurbish-to-Lease_Model_for_Medical_Essentials
       authors: [Zhongxin Hu, Christina Imdahl, Yeqing Zhou, Zumbul Atan]
       summary: Instead of donations that often fail, manufacturers refurbish and lease medical equipment, deciding replacement timing and price.
-      status: Working paper
-      status_type: working
       presentations:
         - year: 2026
           event: INFORMS Annual Meeting · San Francisco, USA
@@ -37,8 +34,6 @@
     - title: "Circularity for Vaccine Cold Chain Equipment"
       authors: [Zhongxin Hu]
       summary: How can a circular framework ensure that vaccine cold chain equipment is safely decommissioned, recovered, and disposed of efficiently?
-      status: Work in progress
-      status_type: progress
 
 - group: Publications
   papers:
@@ -46,8 +41,6 @@
       url: https://doi.org/10.1016/j.ejor.2026.10.041
       authors: [Zhongxin Hu, Christina Imdahl, Zumbul Atan]
       summary: Should OEMs remanufacture in-house or authorize third parties, if that choice shapes how consumers value new and remanufactured goods?
-      status: Published
-      status_type: published
       venue: European Journal of Operational Research
       year: 2027
       presentations:
@@ -65,8 +58,6 @@
       url: https://doi.org/10.1007/s11009-023-10047-w
       authors: [Jian Cao, Yongjiang Guo, Zhongxin Hu]
       summary: When an M/M/1 queue discloses its length only below a threshold, which threshold minimizes idleness, and how does loss preference shift it?
-      status: Published
-      status_type: published
       venue: Methodology and Computing in Applied Probability
       year: 2023
       links:
@@ -77,8 +68,6 @@
       url: https://doi.org/10.12341/jssms22073
       authors: [Zhongxin Hu, Yongjiang Guo]
       summary: How a newsvendor should cooperate with advertisers under partial quality disclosure.
-      status: Published
-      status_type: published
       venue: Journal of Systems Science and Mathematical Sciences
       year: 2023
       links:
