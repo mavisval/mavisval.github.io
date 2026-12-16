@@ -342,14 +342,14 @@ a:focus-visible {
 }
 
 /*
- * Subpages use a wider 1200px column; the homepage (it has the profile photo)
+ * Subpages use a wider 1080px column; the homepage (it has the profile photo)
  * keeps site.max_width. The menu bar and footer follow the page content so
  * their edges line up.
  */
 body:not(:has(.profile)) #navbar > .container,
 body:not(:has(.profile)) .container[role="main"],
 body:not(:has(.profile)) footer > .container {
-  max-width: 1200px;
+  max-width: 1080px;
 }
 
 .navbar {
