@@ -26,12 +26,14 @@ nav_order: 1
       </h3>
       <p class="paper-venue">
         <span class="paper-status paper-status--{{ paper.status_type }}">{{ paper.status }}</span>
-        {% if paper.venue %}<em>{{ paper.venue }}</em>{% if paper.year %}, {{ paper.year }}{% endif %}{% endif %}
       </p>
       <p class="paper-authors">
         {% for author in paper.authors %} {% if author == self_name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %} {%- unless
         forloop.last %}, {% endunless %} {% endfor %}
       </p>
+      {% if paper.venue %}
+      <p class="paper-journal"><em>{{ paper.venue }}</em>{% if paper.year %}, {{ paper.year }}{% endif %}</p>
+      {% endif %}
       <p class="paper-summary">{{ paper.summary }}</p>
       {% if paper.presentations %}
       <details class="paper-presentations">

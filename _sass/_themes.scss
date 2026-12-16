@@ -707,7 +707,7 @@ html[data-theme="dark"] {
 }
 
 .paper .paper-venue {
-  grid-row: 1 / span 2;
+  grid-row: 1;
   grid-column: 2;
   margin: 0.2rem 0 0;
   color: var(--global-text-color-light);
@@ -715,14 +715,6 @@ html[data-theme="dark"] {
   line-height: 1.45;
   text-align: right;
   white-space: nowrap;
-}
-
-/* On medium screens a full journal name would squeeze the title, so let it wrap. */
-@media (max-width: 1099.98px) {
-  .paper .paper-venue {
-    max-width: 15rem;
-    white-space: normal;
-  }
 }
 
 .paper-status {
@@ -755,6 +747,12 @@ html[data-theme="dark"] {
 .paper .paper-authors strong {
   color: var(--global-text-color);
   font-weight: 650;
+}
+
+.paper .paper-journal {
+  margin: 0.1rem 0 0;
+  color: var(--global-text-color-light);
+  font-size: 0.9rem;
 }
 
 .paper .paper-summary {
