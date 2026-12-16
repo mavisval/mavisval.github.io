@@ -341,6 +341,15 @@ a:focus-visible {
   padding-left: clamp(1.1rem, 4vw, 2rem);
 }
 
+/*
+ * Page width for every page (menu, content, footer). The theme's compiled CSS
+ * hard-codes 930px, so read max_width from _config.yml (exposed by the theme
+ * as --max-content-width) with a selector specific enough to win.
+ */
+body .container {
+  max-width: var(--max-content-width, 1080px);
+}
+
 .navbar {
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
