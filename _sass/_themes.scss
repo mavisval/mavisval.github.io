@@ -412,6 +412,11 @@ body .container {
   text-align: center;
 }
 
+/* The theme sets a monospace font here later in the cascade; a more specific selector wins. */
+.post .profile .more-info {
+  font-family: var(--academic-sans);
+}
+
 .profile .more-info p {
   margin-bottom: 0.2rem;
 }
@@ -692,9 +697,10 @@ html[data-theme="dark"] .publications h2.bibliography {
   font-size: 0.92rem;
 }
 
+/* Own name: bold, but in the same grey as co-authors so it is findable without being loud. */
 .paper .paper-authors strong {
-  color: var(--global-text-color);
-  font-weight: 650;
+  color: inherit;
+  font-weight: 700;
 }
 
 .paper .paper-journal {
@@ -877,6 +883,64 @@ html[data-theme="dark"] .project-period > h2 {
   margin: 0;
   color: var(--global-text-color-light);
   font-size: 0.9rem;
+}
+
+.teaching-intro {
+  margin-bottom: 2rem;
+}
+
+.teaching-group article p.teaching-desc {
+  margin-top: 0.3rem;
+  color: var(--global-text-color);
+  font-size: 0.92rem;
+}
+
+/* News list on the homepage (_pages/about.md). */
+.news {
+  clear: both;
+  padding-top: 1.5rem;
+}
+
+.news h2 {
+  margin: 0 0 0.75rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--global-divider-color);
+  border-bottom: 0;
+  font-family: var(--academic-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.news ul {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.news li {
+  position: relative;
+  max-width: none;
+  margin-bottom: 0.45rem;
+  padding-left: 6.5rem;
+}
+
+.news li > strong:first-child {
+  position: absolute;
+  left: 0;
+  font-weight: 600;
+}
+
+@media (max-width: 575.98px) {
+  .news li {
+    padding-left: 0;
+  }
+
+  .news li > strong:first-child {
+    position: static;
+    display: block;
+  }
 }
 
 .teaching-group time {

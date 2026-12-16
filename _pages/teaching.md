@@ -6,28 +6,32 @@ nav: true
 nav_order: 2
 ---
 
+<p class="teaching-intro">
+  I have been a teaching assistant for operations management, probability, mathematics, and reinforcement learning courses at Eindhoven University of
+  Technology and Beijing University of Posts and Telecommunications. At Eindhoven University of Technology, I supervise bachelor's theses on topics
+  ranging from purchasing and maintenance to scheduling and leasing.
+</p>
+
 <div class="teaching-experience">
   <section class="teaching-group">
     <p class="teaching-label">Teaching Assistant · BSc</p>
     <article>
       <h2>Fundamentals of Operations Management</h2>
       <p>Eindhoven University of Technology</p>
-      <time>Q3 2025/26</time>
-    </article>
-    <article>
-      <h2>Fundamentals of Operations Management</h2>
-      <p>Eindhoven University of Technology</p>
-      <time>Q3 2024/25</time>
+      <time>Q3 2024/25, Q3 2025/26</time>
+      <p class="teaching-desc">Bachelor's course on quantitative operations management. Topics include EOQ and lot sizing, mixed-integer linear programming, production scheduling, the newsvendor problem, transportation problems, and warehouse operations (unit-load and forward areas, order-picking routing).</p>
     </article>
     <article>
       <h2>Probability Theory and Stochastic Processes</h2>
       <p>Beijing University of Posts and Telecommunications</p>
       <time>Spring 2021</time>
+      <p class="teaching-desc">Undergraduate course in probability theory and stochastic processes. Topics include random variables, Markov chains, and Poisson processes.</p>
     </article>
     <article>
       <h2>Advanced Mathematics</h2>
       <p>Beijing University of Posts and Telecommunications</p>
       <time>Fall 2020</time>
+      <p class="teaching-desc">First-year undergraduate mathematics course for engineering and science students, covering calculus.</p>
     </article>
   </section>
 
@@ -37,6 +41,7 @@ nav_order: 2
       <h2>Reinforcement Learning: Theory and Applications</h2>
       <p>Beijing University of Posts and Telecommunications</p>
       <time>Summer 2021</time>
+      <p class="teaching-desc">Master's course on reinforcement learning. Topics include Markov decision processes, dynamic programming, and reinforcement learning algorithms.</p>
     </article>
   </section>
 
