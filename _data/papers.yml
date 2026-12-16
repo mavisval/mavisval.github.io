@@ -64,7 +64,7 @@
     - title: "The effect of loss preference on queueing with information disclosure policy"
       url: https://doi.org/10.1007/s11009-023-10047-w
       authors: [Jian Cao, Yongjiang Guo, Zhongxin Hu]
-      summary: How does uninformed customers' loss preference affect joining and idleness, and what queue-length disclosure threshold minimizes idleness?
+      summary: When an M/M/1 queue discloses its length only below a threshold, which threshold minimizes idleness, and how does loss preference shift it?
       status: Published
       status_type: published
       venue: Methodology and Computing in Applied Probability
