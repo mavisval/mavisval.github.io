@@ -341,6 +341,17 @@ a:focus-visible {
   padding-left: clamp(1.1rem, 4vw, 2rem);
 }
 
+/*
+ * Subpages use a wider 1200px column; the homepage (it has the profile photo)
+ * keeps site.max_width. The menu bar and footer follow the page content so
+ * their edges line up.
+ */
+body:not(:has(.profile)) #navbar > .container,
+body:not(:has(.profile)) .container[role="main"],
+body:not(:has(.profile)) footer > .container {
+  max-width: 1200px;
+}
+
 .navbar {
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
@@ -619,6 +630,172 @@ html[data-theme="dark"] .publications h2.bibliography {
 
 .publications h2.bibliography:first-of-type + ol.bibliography > li:last-child {
   border-bottom: 0;
+}
+
+/* Papers page (_pages/publications.html, data in _data/papers.yml). */
+:root {
+  --paper-status-published: #4f7e66;
+  --paper-status-working: #9a7440;
+  --paper-status-progress: #5f7487;
+}
+
+html[data-theme="dark"] {
+  --paper-status-published: #a5cfb7;
+  --paper-status-working: #d8b88a;
+  --paper-status-progress: #a9bccd;
+}
+
+.research-intro {
+  margin-bottom: 2.5rem;
+}
+
+.research-intro p {
+  margin-bottom: 0.9rem;
+}
+
+.paper-group {
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.paper-group + .paper-group {
+  margin-top: 2.5rem;
+}
+
+.paper-group-label {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+  color: var(--global-text-color);
+  font-family: var(--academic-sans);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.paper {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 2rem;
+  padding: 1.1rem 0;
+}
+
+.paper + .paper {
+  border-top: 1px solid color-mix(in srgb, var(--global-divider-color) 70%, transparent);
+}
+
+.paper > * {
+  grid-column: 1;
+}
+
+.paper .paper-title {
+  margin: 0 0 0.3rem;
+  padding: 0;
+  border: 0;
+  font-family: var(--academic-serif);
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.paper .paper-title a {
+  color: var(--global-text-color);
+}
+
+.paper .paper-title a:hover {
+  color: var(--global-theme-color-dark);
+  text-decoration: none;
+}
+
+.paper .paper-venue {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  margin: 0.2rem 0 0;
+  color: var(--global-text-color-light);
+  font-size: 0.86rem;
+  line-height: 1.45;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* On medium screens a full journal name would squeeze the title, so let it wrap. */
+@media (max-width: 1099.98px) {
+  .paper .paper-venue {
+    max-width: 15rem;
+    white-space: normal;
+  }
+}
+
+.paper-status {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.paper-status--published {
+  color: var(--paper-status-published);
+}
+
+.paper-status--working {
+  color: var(--paper-status-working);
+}
+
+.paper-status--progress {
+  color: var(--paper-status-progress);
+}
+
+.paper .paper-authors {
+  margin: 0;
+  color: var(--global-text-color-light);
+  font-size: 0.92rem;
+}
+
+.paper .paper-authors strong {
+  color: var(--global-text-color);
+  font-weight: 650;
+}
+
+.paper .paper-summary {
+  grid-column: 1 / -1;
+  max-width: none;
+  margin: 0.45rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.paper details.paper-presentations {
+  margin-top: 0.6rem;
+}
+
+.paper details.paper-presentations summary {
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.paper details.paper-presentations summary:hover {
+  color: var(--global-theme-color-dark);
+}
+
+.paper details.paper-presentations summary .paper-award {
+  margin-left: 0.5rem;
+}
+
+.paper details.paper-presentations[open] summary .paper-award {
+  display: none;
+}
+
+.paper details.paper-presentations ul {
+  margin-top: 0.5rem;
+  font-size: 0.88rem;
+}
+
+.paper .links {
+  margin-top: 0.7rem;
 }
 
 .project-timeline {
@@ -983,6 +1160,20 @@ footer {
 
   .project-period > h2 {
     margin-bottom: 1rem;
+  }
+
+  .paper {
+    display: block;
+  }
+
+  .paper .paper-venue {
+    margin: 0 0 0.3rem;
+    text-align: left;
+  }
+
+  .paper-status {
+    display: inline;
+    margin-right: 0.5rem;
   }
 
   .teaching-group {

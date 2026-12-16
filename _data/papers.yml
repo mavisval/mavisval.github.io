@@ -1,0 +1,86 @@
+# Papers shown on /publications/ (rendered by _pages/publications.md).
+#
+# Each group becomes one section. Per paper:
+#   title, url (optional, title link), authors (your own name is bolded automatically),
+#   summary (one line on what the paper does), status (label on the right),
+#   status_type (working | progress | published; picks the label colour), venue, year,
+#   presentations (optional; collapsed by default; an award on one is also shown when collapsed), links.
+
+- group: Working papers
+  papers:
+    - title: "Profit Meets Purpose: Refurbish-to-Lease Model for Medical Essentials"
+      url: https://www.researchgate.net/publication/406075772_Profit_Meets_Purpose_Refurbish-to-Lease_Model_for_Medical_Essentials
+      authors: [Zhongxin Hu, Christina Imdahl, Yeqing Zhou, Zumbul Atan]
+      summary: A refurbish-to-lease model that widens access to medical equipment while staying profitable.
+      status: Working paper
+      status_type: working
+      presentations:
+        - year: 2026
+          event: INFORMS Annual Meeting · San Francisco, USA
+        - year: 2026
+          event: POMS SCM Research Webinar · Online
+        - year: 2026
+          event: OPAC Conference · Heeze, the Netherlands
+          award: Best Presentation Award
+        - year: 2026
+          event: Circularity and Sustainability Workshop · Utrecht, the Netherlands · Poster
+        - year: 2025
+          event: INFORMS Annual Meeting · Atlanta, USA
+        - year: 2025
+          event: Beta Symposium · Soesterberg, the Netherlands
+      links:
+        - label: ResearchGate
+          url: https://www.researchgate.net/publication/406075772_Profit_Meets_Purpose_Refurbish-to-Lease_Model_for_Medical_Essentials
+
+- group: Work in progress
+  papers:
+    - title: "Circular Business Models for Humanitarian Cold-Chain Equipment (working title)"
+      authors: [Zhongxin Hu]
+      summary: Service-based models for managing solar-powered cold-chain equipment at the end of its use.
+      status: Work in progress
+      status_type: progress
+
+- group: Publications
+  papers:
+    - title: "Strategic Selection of Remanufacturing Business Models: A Consumer Perception Perspective"
+      url: https://doi.org/10.1016/j.ejor.2026.10.041
+      authors: [Zhongxin Hu, Christina Imdahl, Zumbul Atan]
+      summary: How the choice of who remanufactures shapes how consumers value new and remanufactured products.
+      status: Published
+      status_type: published
+      venue: European Journal of Operational Research
+      year: 2027
+      presentations:
+        - year: 2025
+          event: OPAC Conference · Heeze, the Netherlands
+        - year: 2024
+          event: International Symposium on Inventories · Budapest, Hungary
+      links:
+        - label: DOI
+          url: https://doi.org/10.1016/j.ejor.2026.10.041
+        - label: ResearchGate
+          url: https://www.researchgate.net/publication/397600707_Strategic_Selection_of_Remanufacturing_Business_Models_A_Consumer_Perception_Perspective
+
+    - title: "The effect of loss preference on queueing with information disclosure policy"
+      url: https://doi.org/10.1007/s11009-023-10047-w
+      authors: [Jian Cao, Yongjiang Guo, Zhongxin Hu]
+      summary: How customers' loss preferences affect joining a queue under different disclosure policies.
+      status: Published
+      status_type: published
+      venue: Methodology and Computing in Applied Probability
+      year: 2023
+      links:
+        - label: DOI
+          url: https://doi.org/10.1007/s11009-023-10047-w
+
+    - title: "Cooperating strategy of newsvendor with advertisers under partial quality disclosure (in Chinese)"
+      url: https://doi.org/10.12341/jssms22073
+      authors: [Zhongxin Hu, Yongjiang Guo]
+      summary: How a newsvendor should cooperate with advertisers under partial quality disclosure.
+      status: Published
+      status_type: published
+      venue: Journal of Systems Science and Mathematical Sciences
+      year: 2023
+      links:
+        - label: DOI
+          url: https://doi.org/10.12341/jssms22073

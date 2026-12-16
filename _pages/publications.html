@@ -1,0 +1,63 @@
+---
+layout: page
+permalink: /publications/
+title: Papers
+nav: true
+nav_order: 1
+---
+
+<div class="research-intro">
+  <p>
+    My research asks how circular business models, such as remanufacturing, refurbishment, and leasing, can create economic value while improving
+    environmental and societal outcomes, in both commercial and humanitarian settings. I build stylized analytical models, often with game-theoretic
+    interactions and consumer choice.
+  </p>
+</div>
+
+<div class="paper-list">
+  {% assign self_name = site.first_name | append: ' ' | append: site.last_name %} {% for group in site.data.papers %}
+  <section class="paper-group">
+    <h2 class="paper-group-label">{{ group.group }}</h2>
+    {% for paper in group.papers %}
+    <article class="paper">
+      <h3 class="paper-title">
+        {% if paper.url %}<a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a>{% else %}{{ paper.title }}{% endif
+        %}
+      </h3>
+      <p class="paper-venue">
+        <span class="paper-status paper-status--{{ paper.status_type }}">{{ paper.status }}</span>
+        {% if paper.venue %}<em>{{ paper.venue }}</em>{% if paper.year %}, {{ paper.year }}{% endif %}{% endif %}
+      </p>
+      <p class="paper-authors">
+        {% for author in paper.authors %} {% if author == self_name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %} {%- unless
+        forloop.last %}, {% endunless %} {% endfor %}
+      </p>
+      <p class="paper-summary">{{ paper.summary }}</p>
+      {% if paper.presentations %}
+      <details class="paper-presentations">
+        <summary>
+          Presentations ({{ paper.presentations | size }}) {% for p in paper.presentations %}{% if p.award %}<span class="paper-award"
+            >{{ p.award }}</span
+          >{% endif %}{% endfor %}
+        </summary>
+        <ul>
+          {% for p in paper.presentations %}
+          <li>
+            <span class="presentation-year">{{ p.year }}</span>
+            <span>{{ p.event }}{% if p.award %} · <span class="paper-award">{{ p.award }}</span>{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </details>
+      {% endif %} {% if paper.links %}
+      <div class="links">
+        {% for link in paper.links %}
+        <a class="btn btn-sm z-depth-0" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
