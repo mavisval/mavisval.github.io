@@ -716,30 +716,18 @@ html[data-theme="dark"] .publications h2.bibliography {
   line-height: 1.55;
 }
 
-.paper details.paper-presentations {
+.paper .paper-presentations {
   margin-top: 0.6rem;
 }
 
-.paper details.paper-presentations summary {
+.paper .paper-presentations-label {
+  margin: 0;
   color: var(--global-text-color-light);
   font-size: 0.85rem;
-  cursor: pointer;
 }
 
-.paper details.paper-presentations summary:hover {
-  color: var(--global-theme-color-dark);
-}
-
-.paper details.paper-presentations summary .paper-award {
-  margin-left: 0.5rem;
-}
-
-.paper details.paper-presentations[open] summary .paper-award {
-  display: none;
-}
-
-.paper details.paper-presentations ul {
-  margin-top: 0.5rem;
+.paper .paper-presentations ul {
+  margin-top: 0.3rem;
   font-size: 0.88rem;
 }
 
