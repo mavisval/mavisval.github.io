@@ -19,7 +19,7 @@ nav_order: 2
       <h2>Fundamentals of Operations Management</h2>
       <p>Eindhoven University of Technology</p>
       <time>Q3 2024/25, Q3 2025/26</time>
-      <p class="teaching-desc">Foundational bachelor's course in operations management that prepares students for later courses in stochastic operations management, supply chain management, and the Master's program in Operations Management & Logistics. Topics include EOQ and lot sizing, mixed-integer linear programming, production scheduling, the newsvendor problem, transportation problems, and warehouse operations (unit-load and forward areas, order-picking routing).</p>
+      <p class="teaching-desc">Foundational bachelor's course in operations management that prepares students for later supply chain and operations courses. Topics include lot sizing, mixed-integer programming, scheduling, the newsvendor problem, transportation, and warehouse operations.</p>
     </article>
     <article>
       <h2>Probability Theory and Stochastic Processes</h2>
