@@ -41,7 +41,7 @@ nav_order: 2
       <h2>Reinforcement Learning: Theory and Applications</h2>
       <p>Beijing University of Posts and Telecommunications</p>
       <time>Summer 2021</time>
-      <p class="teaching-desc">Master's course on reinforcement learning. Topics include Markov decision processes, dynamic programming, and reinforcement learning algorithms.</p>
+      <p class="teaching-desc">Elective summer-school course for postgraduate students. Tutorials are based on Sutton and Barto's <a href="https://www.amazon.com/dp/0262039249" target="_blank" rel="noopener noreferrer"><em>Reinforcement Learning: An Introduction</em></a> (2nd ed.).</p>
     </article>
   </section>
 
