@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /interests/
-title: Beyond Research
+title: Outside Work
 nav: true
 nav_order: 7
 ---
@@ -56,6 +56,7 @@ nav_order: 7
     {% endif %}
 
 {% endfor %}
+
 </div>
 
 <style>
