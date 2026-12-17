@@ -18,13 +18,27 @@ nav_order: 7
 
 <div class="photo-collections">
   {% for collection in photo_collections %}
-    {% assign photo_count = 0 %}
+    {% comment %}
+      Collect this collection's photos, skipping the resized copies that jekyll-imagemagick
+      generates next to each original (e.g. photo-480.webp, photo-800.webp, photo-1400.webp).
+    {% endcomment %}
+    {% assign photo_paths = "" %}
     {% for photo in photo_files %}
       {% assign photo_extension = photo.extname | downcase %}
       {% if photo.path contains collection.dir and photo_extensions contains photo_extension %}
-        {% assign photo_count = photo_count | plus: 1 %}
+        {% assign is_resized_copy = false %}
+        {% for width in site.imagemagick.widths %}
+          {% assign width_suffix = "-" | append: width %}
+          {% assign suffix_length = width_suffix | size %}
+          {% assign suffix_start = 0 | minus: suffix_length %}
+          {% assign name_end = photo.basename | slice: suffix_start, suffix_length %}
+          {% if name_end == width_suffix %}{% assign is_resized_copy = true %}{% endif %}
+        {% endfor %}
+        {% unless is_resized_copy %}{% assign photo_paths = photo_paths | append: photo.path | append: "|" %}{% endunless %}
       {% endif %}
     {% endfor %}
+    {% assign collection_photos = photo_paths | split: "|" %}
+    {% assign photo_count = collection_photos | size %}
     {% if photo_count > 0 %}
     <section class="photo-collection" data-stacked-carousel tabindex="0" aria-label="{{ collection.collection_name }} photo collection">
       <header class="photo-collection__header">
@@ -36,15 +50,11 @@ nav_order: 7
       </header>
 
       <div class="stacked-carousel__stage">
-        {% assign photo_number = 0 %}
-        {% for photo in photo_files %}
-          {% assign photo_extension = photo.extname | downcase %}
-          {% if photo.path contains collection.dir and photo_extensions contains photo_extension %}
-            <figure class="stacked-carousel__slide" data-slide-index="{{ photo_number }}">
-              <img{% if photo_number == 0 %} src="{{ photo.path | relative_url }}"{% else %} data-src="{{ photo.path | relative_url }}"{% endif %} alt="{{ collection.collection_name }} photograph {{ photo_number | plus: 1 }}" loading="lazy" decoding="async">
-            </figure>
-            {% assign photo_number = photo_number | plus: 1 %}
-          {% endif %}
+        {% for photo_path in collection_photos %}
+          {% assign photo_number = forloop.index0 %}
+          <figure class="stacked-carousel__slide" data-slide-index="{{ photo_number }}">
+            <img{% if photo_number == 0 %} src="{{ photo_path | relative_url }}"{% else %} data-src="{{ photo_path | relative_url }}"{% endif %} alt="{{ collection.collection_name }} photograph {{ photo_number | plus: 1 }}" loading="lazy" decoding="async">
+          </figure>
         {% endfor %}
 
         <div class="stacked-carousel__controls">
