@@ -395,8 +395,8 @@ body .container {
 
 .profile {
   float: left !important;
-  width: min(100%, 18rem) !important;
-  margin: 0 clamp(3rem, 8vw, 6rem) 2rem 0 !important;
+  width: min(100%, 14rem) !important;
+  margin: 0 clamp(2rem, 5vw, 3.5rem) 1.5rem 0 !important;
 }
 
 .profile img {
@@ -415,6 +415,7 @@ body .container {
 /* The theme sets a monospace font here later in the cascade; a more specific selector wins. */
 .post .profile .more-info {
   font-family: var(--academic-sans);
+  font-size: 0.8rem;
 }
 
 .profile .more-info p {
@@ -423,6 +424,7 @@ body .container {
 
 .about-introduction p {
   max-width: none;
+  line-height: 1.7;
   text-align: left;
   text-align-last: left;
   hyphens: none;
@@ -887,7 +889,16 @@ html[data-theme="dark"] .project-period > h2 {
 /* News list on the homepage (_pages/about.md). */
 .news {
   clear: both;
-  padding-top: 1.5rem;
+  padding-top: 0.75rem;
+}
+
+/* Homepage only: tighter space under the name so bio and news fit on a laptop screen. */
+.post:has(.profile) .post-header {
+  margin-bottom: 1.5rem;
+}
+
+.about-introduction strong {
+  font-weight: 650;
 }
 
 .news h2 {

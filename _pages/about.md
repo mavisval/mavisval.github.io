@@ -18,7 +18,7 @@ social: true # social icons under the profile photo (see _layouts/about.liquid)
 
 <div class="about-introduction" markdown="1">
 
-I’m Zhongxin Hu (pronounced “Jong-sheen Hoo”), a PhD candidate in Operations Management at [Eindhoven University of Technology](https://research.tue.nl/en/persons/zhongxin-hu/) and currently a visiting researcher at [INSEAD](https://www.insead.edu/).
+Hi, welcome to my website! I’m Zhongxin Hu (pronounced “Jong-sheen Hoo”), a PhD candidate in Operations Management at [Eindhoven University of Technology](https://research.tue.nl/en/persons/zhongxin-hu/) and currently a visiting researcher at [INSEAD](https://www.insead.edu/).
 
 My research focuses on sustainable operations and supply chain management. I study how circular business models, such as remanufacturing, refurbishment, and leasing, can balance economic, environmental, and societal goals, from commercial markets to humanitarian supply chains. My work develops stylized optimization models, often incorporating game-theoretic interactions and consumer choice, with applications to [remanufactured consumer products](https://doi.org/10.1016/j.ejor.2026.10.041), medical equipment for low-resource health systems, and vaccine cold chains.
 
