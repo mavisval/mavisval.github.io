@@ -25,7 +25,7 @@ nav_order: 2
       <h2>Probability Theory and Stochastic Processes</h2>
       <p>Beijing University of Posts and Telecommunications</p>
       <time>Spring 2021</time>
-      <p class="teaching-desc">Undergraduate course in probability theory and stochastic processes. Topics include random variables, Markov chains, and Poisson processes.</p>
+      <p class="teaching-desc">Compulsory mathematics course for undergraduates across programs, taught in English. Topics include probability and expectation, integration, convergence, and the basics of Markov chains.</p>
     </article>
     <article>
       <h2>Advanced Mathematics</h2>
