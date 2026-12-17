@@ -60,7 +60,7 @@ nav_order: 7
 </div>
 
 <style>
-  .beyond-research-introduction, .beyond-research-introduction p { max-width: none; width: 100%; }
+  .beyond-research-introduction { margin-bottom: 2rem; }
   .photo-collections { display: grid; gap: 4.5rem; margin-top: 3rem; }
   .photo-collection { border-top: 1px solid var(--global-divider-color); outline: none; padding-top: 0.85rem; }
   .photo-collection:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 0.6rem; }
