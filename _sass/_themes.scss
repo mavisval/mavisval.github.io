@@ -808,19 +808,20 @@ html[data-theme="dark"] .project-period > h2 {
   background: var(--global-card-bg-color);
 }
 
-.cv-document {
-  display: grid;
-  gap: 1.25rem;
-  width: 100%;
-}
-
-.cv-document img {
+/* CV page: the PDF scrolls inside a framed viewer (_pages/cv.md). */
+.cv-viewer iframe {
   display: block;
   width: 100%;
-  height: auto;
+  height: 80vh;
+  min-height: 32rem;
   border: 1px solid var(--global-divider-color);
   background: #ffffff;
-  box-shadow: var(--academic-shadow);
+}
+
+.cv-viewer .cv-fallback {
+  margin-top: 0.5rem;
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
 }
 
 .teaching-experience {
