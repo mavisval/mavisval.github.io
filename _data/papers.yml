@@ -67,7 +67,7 @@
     - title: "Cooperating strategy of newsvendor with advertisers under partial quality disclosure (in Chinese)"
       url: https://doi.org/10.12341/jssms22073
       authors: [Zhongxin Hu, Yongjiang Guo]
-      summary: How a newsvendor should cooperate with advertisers under partial quality disclosure.
+      summary: How should a newsvendor set order quantity and ad price for an advertiser, and which quality levels should it disclose when quality is private?
       venue: Journal of Systems Science and Mathematical Sciences
       year: 2023
       links:
