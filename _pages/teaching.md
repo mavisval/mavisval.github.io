@@ -31,7 +31,7 @@ nav_order: 2
       <h2>Advanced Mathematics</h2>
       <p>Beijing University of Posts and Telecommunications</p>
       <time>Fall 2020</time>
-      <p class="teaching-desc">Compulsory mathematics course for engineering and science undergraduates. Topics include calculus and analysis, linear algebra, and advanced algebra.</p>
+      <p class="teaching-desc">Compulsory mathematics course for engineering and science undergraduates. Topics include calculus and analysis, and linear and abstract algebra.</p>
     </article>
   </section>
 
