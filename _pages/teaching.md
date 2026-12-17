@@ -7,9 +7,9 @@ nav_order: 2
 ---
 
 <p class="teaching-intro">
-  I have been a teaching assistant for an operations management course at Eindhoven University of Technology, and for probability, mathematics, and
-  reinforcement learning courses at Beijing University of Posts and Telecommunications. At Eindhoven University of Technology, I supervise bachelor's
-  theses on topics such as maintenance policies, scheduling, and AI-supported tools for automating purchasing.
+  I have been a teaching assistant for an operations management course during my PhD, and for foundational mathematics courses during my master's. At
+  Eindhoven University of Technology, I supervise bachelor's theses on topics such as maintenance policies, labor scheduling, and AI-agent tools for
+  procurement.
 </p>
 
 <div class="teaching-experience">
