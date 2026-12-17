@@ -18,7 +18,7 @@ nav_order: 2
     <article>
       <h2>Fundamentals of Operations Management</h2>
       <p>Eindhoven University of Technology</p>
-      <time>Q3 2024/25, Q3 2025/26</time>
+      <time>Spring 2025, Spring 2026</time>
       <p class="teaching-desc">Foundational bachelor's course in operations management that prepares students for later supply chain and operations courses. Topics include lot sizing, mixed-integer programming, scheduling, the newsvendor problem, transportation, and warehouse operations.</p>
     </article>
     <article>
@@ -50,27 +50,27 @@ nav_order: 2
     <article>
       <h2>AI-supported operational purchasing at Hytech-Pommec</h2>
       <p>Eindhoven University of Technology · First and daily supervisor</p>
-      <time>2026/27 (ongoing)</time>
+      <time>2026–27 (ongoing)</time>
     </article>
     <article>
       <h2>Title TBD</h2>
       <p>Eindhoven University of Technology · First and daily supervisor</p>
-      <time>2026/27 (ongoing)</time>
+      <time>2026–27 (ongoing)</time>
     </article>
     <article>
       <h2>Condition-based maintenance policy for bearings: minimizing total expected cost rate</h2>
       <p>Eindhoven University of Technology · First and daily supervisor</p>
-      <time>2025/26</time>
+      <time>2025–26</time>
     </article>
     <article>
       <h2>Evaluating task scheduling methods for manual labor in front-end semiconductor fabs: a simulation study</h2>
       <p>Eindhoven University of Technology · Daily supervisor</p>
-      <time>2024/25</time>
+      <time>2024–25</time>
     </article>
     <article>
       <h2>Optimizing the pay-per-use price and timing of remanufacturing for leasing medical devices to hospitals in low-resource countries</h2>
       <p>Eindhoven University of Technology · Daily supervisor</p>
-      <time>2024/25</time>
+      <time>2024–25</time>
     </article>
   </section>
 
