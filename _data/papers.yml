@@ -57,7 +57,7 @@
     - title: "The effect of loss preference on queueing with information disclosure policy"
       url: https://doi.org/10.1007/s11009-023-10047-w
       authors: [Jian Cao, Yongjiang Guo, Zhongxin Hu]
-      summary: When an M/M/1 queue discloses its length only below a threshold, which threshold minimizes idleness, and how does loss preference shift it?
+      summary: How should a manager selectively disclose an M/M/1 queue's length to minimize idleness when customers differ in loss preference?
       venue: Methodology and Computing in Applied Probability
       year: 2023
       links:
